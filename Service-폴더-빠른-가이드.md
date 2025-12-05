@@ -1,5 +1,3 @@
-# Service 폴더 빠른 가이드
-
 `service/` 는 IoT 하드웨어와 UI 를 잇는 두 레이어로 나뉩니다.
 
 - `service/app/`: 시리얼 장치 ↔ DB ↔ REST API 백엔드
